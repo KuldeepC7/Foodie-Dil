@@ -1,0 +1,124 @@
+
+
+.section-food-hd{
+    height: 450px;
+    padding-top: 80px;
+    position: relative;
+    overflow: hidden;
+
+    
+ 
+}
+
+.food-section-img{
+    height: 100%;
+    background-color: aqua;
+    z-index: -1;
+   
+}
+
+video {
+    object-fit: cover;
+    object-position: center;
+    z-index: -1;
+  }
+
+  .food-black-cover{
+    background-color: rgba(0, 0, 0, 0.515);
+    height: 100%;
+    width: 100%;
+    z-index: 2;
+    position: absolute;
+  
+  }
+
+  .txt-hd-food{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    color: #ffff;
+    z-index: 3;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Great Vibes', cursive;
+    gap: 15px;
+  }
+
+  .food-txt-hd{
+    font-size: 3rem;
+  }
+
+  .food-txt-pr{
+    font-size: 2rem;
+  }
+
+  .food-section-cards{
+    height: 625vh;
+    /* width: 100%; */
+    background-color: #4a3a31;
+    padding: 30px 60px;
+    
+  }
+
+  .card{
+    background-color: #fff;
+    height: 370px;
+    width: 280px;
+    border-radius: 20px;
+    padding: 10px 10px;
+    overflow: hidden;
+    position: relative;
+    transition: 0.2s ease-in;
+  }
+
+  .card:hover{
+    box-shadow: black 0px 0px 30px;
+  }
+  
+
+  .card-img{
+    height: 280px;
+    border-radius: 20px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+  .card-img img {
+    height: 280px;
+    width: 280px;
+    border-radius: 20px 20px 0 0;
+  }
+
+  .card-info{
+    position: absolute;
+    margin-top: 10px;
+    margin-left: 12px;
+    
+  }
+
+  .star{
+    color: gold;
+    margin-top: 5px;
+    margin-bottom: 5px;
+  }
+
+  .cards-row{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    height: 100vh;
+    background-color: #4a3a31;
+  }
+
+
+
+  
+

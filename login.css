@@ -1,0 +1,177 @@
+
+
+
+
+.header {
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #eeb201 ;
+  position: fixed;
+  width: 100%;
+  z-index: 99;
+  
+}
+
+.navbar-list {
+  display: flex;
+  gap: 1.7rem;
+  list-style: none;
+}
+
+.nav-links {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #000;
+  transition: 0.s ease-in-out;
+}
+
+.active {
+  color: #e31919;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #080708;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.icon {
+  display: flex;
+  list-style: none;
+  gap: 1.7rem;
+}
+
+
+.header a:hover {
+  color: #ff2108;
+}
+
+.menu-btn{
+  display: none;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar-list{
+      display: none;
+  }
+
+  .menu-btn{
+      display: block;
+  }
+
+  .navbar-list.show {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      width: 30%;
+      height: 35vh;
+      gap: 1rem;
+      left: 0;
+      border-bottom-right-radius: 15px;
+      position: absolute;
+      background-color: #F7F9F9 ;
+      margin-top: 40px;
+  }
+  .navbar-list li{
+      margin-top: 25px;
+      margin-right: 15px;
+  }
+} 
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+  min-height: 100vh;
+  width: 100%;
+  background: #4a3a31;
+}
+.container{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  max-width: 430px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 7px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+.container .registration{
+  display: none;
+}
+#check:checked ~ .registration{
+  display: block;
+}
+#check:checked ~ .login{
+  display: none;
+}
+#check{
+  display: none;
+}
+.container .form{
+  padding: 2rem;
+}
+.form header{
+  font-size: 2rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+ .form input{
+   height: 60px;
+   width: 100%;
+   padding: 0 15px;
+   font-size: 17px;
+   margin-bottom: 1.3rem;
+   border: 1px solid #ddd;
+   border-radius: 6px;
+   outline: none;
+ }
+ .form input:focus{
+   box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+ }
+.form a{
+  font-size: 16px;
+  /* color: #F7934C; */
+  color: red;
+  text-decoration: none;
+}
+.form a:hover{
+  text-decoration: underline;
+}
+.form input.button{
+  color: #fff;
+  /* background: #F7934C; */
+  background-color: red;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-top: 1.7rem;
+  cursor: pointer;
+  transition: 0.4s;
+}
+.form input.button:hover{
+  /* background: #F7934C; */
+  background-color: rgb(219, 41, 41);
+}
+.signup{
+  font-size: 17px;
+  text-align: center;
+}
+.signup label{
+  /* color: #F7934C; */
+  color: red;
+  cursor: pointer;
+}
+.signup label:hover{
+  text-decoration: underline;
+}

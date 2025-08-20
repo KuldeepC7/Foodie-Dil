@@ -1,0 +1,70 @@
+body {
+    font-size: 1.12rem;
+}
+
+.about{
+    /* height: 100vh; */
+    width: auto;
+    background-color: #4a3a31;
+    padding-top: 100px;
+}
+
+.hd-about{
+    margin: 0 auto;
+    width: 65.6%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    padding-left: 60px;
+    padding-right: 60px;
+    text-align: center;
+    justify-content: center;
+    height: 255px;
+    color: #fff;
+    text-align: justify;
+}
+
+.hd-about p {
+    margin-top: 25px;
+    text-shadow: 0 4px 10px rgb(96, 25, 25);
+}
+
+.about-main{
+    height: 77vh;
+    background-color: #392c25;
+    padding: 25px 60px;
+    display: flex;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: #fff;
+    
+}
+
+.about-box-left{
+    /* background: url(https://i.pinimg.com/564x/01/5a/47/015a47c7b5488747cc422f0f15fe66f7.jpg) no-repeat center center/cover; */
+    background: url(images/fi/roti-sabji.jpg) no-repeat center center/cover;
+    overflow: hidden; 
+    width: 50%;
+    height: 77%;
+    background-color: aliceblue;
+}
+
+.about-box-right{
+    width: 45%;
+    height: 50%;
+    margin-top: -225px; 
+}
+
+.about-box-right p {
+    margin: 25px 0;
+    text-align: justify;
+    text-shadow: 0 4px 10px rgb(105, 28, 28);
+}
+
+.about-box-right span {
+    font-size: 2rem;
+}
+

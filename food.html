@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food section</title>
+    <link rel="stylesheet" href="food.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html">
+            <div class="logo"><img src="logo.png" width="100px"></div>
+        </a>
+
+        <nav class="navbar">
+            <ul class="navbar-list">
+                <li><a class="nav-links " href="index.html">Home</a></li>
+                <li><a class="nav-links active" href="food.html">food</a></li>
+                <!-- <li><a class="nav-links" href="#">recipe finder</a></li> -->
+                <li><a class="nav-links" href="about.html">about</a></li>
+                <li><a class="nav-links" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="icon">
+            <a class="nav-links" href="login.html"><i class="fa-solid fa-user"></i></a>
+            <a class="nav-links" href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            <a class="menu-btn nav-links" href="#"><i class="fa-solid fa-bars menu-btn"></i></a>
+        </div>
+    </header>
+
+    <section class="section-food-hd">
+        <div class="food-black-cover">
+        </div>
+        <div class="txt-hd-food">
+            <h1 class="food-txt-hd">Satisfy Your Cravings with Foodie Dil ❤️ </h1>
+            <p class="food-txt-pr">Where Every Byte is a Delight</p>
+        </div>
+        <div class="food-section-img">
+            <video src="videoplayback.mp4" autoplay loop muted width="100%" height="100%"></video>
+
+        </div>
+    </section>
+
+    <section class="food-section-cards">
+        <div class="cards-row" id="menu-cards">
+            <!-- <div class="card" id="card">
+                <div class="card-img"><img src="https://i.pinimg.com/564x/1e/a7/fc/1ea7fca510708ed25f97b2ca63809d32.jpg"
+                        alt=""></div>
+                <div class="card-info">
+                    <h4>Pizza</h4>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star-half-stroke"></i>
+                    </div>
+                    <h4>₹149</h4>
+                </div>
+            </div> -->
+        </div>
+
+
+
+
+    </section>
+    <footer class="footer">
+        <div class="footer-txt">
+            <div class="txt-box">
+                <h4>(+91) 9399982573</h4>
+            </div>
+            <div class="txt-box">
+                <h4>foodiedil5777@gmail.com</h4>
+            </div>
+            <div class="txt-box">
+                <h4>www.foodiedil.in</h4>
+            </div>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script>
+        let menu = [
+            {
+                image: "https://i.pinimg.com/564x/1e/a7/fc/1ea7fca510708ed25f97b2ca63809d32.jpg",
+                name: "Pizza",
+                price: 109
+            },
+            {
+                image: "https://t4.ftcdn.net/jpg/02/03/06/45/360_F_203064510_mkerPoGGefI6JwajMaMoshbMwU6PFbhr.jpg",
+                name: "Daal Baati",
+                price: 150
+            },
+            {
+                image: "https://static.toiimg.com/thumb/54308405.cms?width=1200&height=900",
+                name: "Biryani",
+                price: 250
+            },
+            {
+                image: "https://www.licious.in/blog/wp-content/uploads/2020/10/butter-chicken--750x750.jpg",
+                name: "Butter Chicken",
+                price: 300
+            },
+            {
+                image: "https://www.spiceupthecurry.com/wp-content/uploads/2020/09/paneer-tikka-recipe-2.jpg",
+                name: "Paneer Tikka",
+                price: 200
+            },
+            {
+                image: "https://static.toiimg.com/thumb/54289752.cms?imgsize=495844&width=800&height=800",
+                name: "Masala Dosa",
+                price: 100
+            },
+            {
+                image: "https://chefinsideme.files.wordpress.com/2020/07/img_20200719_212944.jpg?w=1568",
+                name: "Chole Bhature",
+                price: 150
+            },
+            {
+                image: "https://www.cookwithmanali.com/wp-content/uploads/2019/08/Homemade-Samosa.jpg",
+                name: "Samosa",
+                price: 20
+            },
+            {
+                image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTEoI1OYb2DcPbckNvV4hS9Jd6LARaCbKYiQiHCXzVsUFw1qWpW5SGI69tVrEHJzzRg0I&usqp=CAU",
+                name: "Rajma Chawal",
+                price: 120
+            },
+            {
+                image: "https://static.toiimg.com/photo/53109843.cms",
+                name: "Aloo Paratha",
+                price: 80
+            },
+            {
+                image: "https://www.gohealthyeverafter.com/wp-content/uploads/2022/04/Tandoori-chicken-tikka-23.jpg",
+                name: "Chicken Tikka",
+                price: 280
+            },
+            {
+                image: "https://www.whiskaffair.com/wp-content/uploads/2020/10/Dal-Makhani-2-3-500x500.jpg",
+                name: "Dal Makhani",
+                price: 180
+            },
+            {
+                image: "https://www.cookwithmanali.com/wp-content/uploads/2021/07/Tandoori-Roti-500x500.jpg",
+                name: "Tandoori Roti",
+                price: 15
+            },
+            {
+                image: "https://veganbell.com/wp-content/uploads/2023/08/Pav-Bhaji-1.jpg",
+                name: "Pav Bhaji",
+                price: 100
+            },
+            {
+                image: "https://www.licious.in/blog/wp-content/uploads/2020/12/Hyderabadi-chicken-Biryani.jpg",
+                name: "Hyderabadi Dum Biryani",
+                price: 280
+            },
+            {
+                image: "https://efoodsdirect.co.uk/wp-content/uploads/2021/09/rui_11zon1.jpg",
+                name: "Fish Curry",
+                price: 320
+            },
+            {
+                image: "https://img-global.cpcdn.com/recipes/3ad5b61d118fd588/400x400cq70/photo.jpg",
+                name: "Idli Sambhar",
+                price: 90
+            },
+            {
+                image: "https://eastindianrecipes.net/wp-content/uploads/2022/09/How-to-Make-North-Indian-Thali-Vegetarian-7-500x500.jpg",
+                name: "Thali",
+                price: 250
+            },
+            {
+                image: "https://healthynibblesandbits.com/wp-content/uploads/2020/01/Saag-Paneer-FF.jpg",
+                name: "Palak Paneer",
+                price: 220
+            },
+            {
+                image: "https://www.whiskaffair.com/wp-content/uploads/2019/02/Mutton-Rogan-Josh-2-3.jpg",
+                name: "Mutton Rogan Josh",
+                price: 350
+            },
+            {
+                image: "https://rakskitchen.net/wp-content/uploads/2011/09/khaman-besan.jpg",
+                name: "Dhokla",
+                price: 60
+            },
+            {
+                image: "https://www.ohmyveg.co.uk/wp-content/uploads/2023/08/Vada-Pav-4-scaled-735x1011.jpg",
+                name: "Vada Pav",
+                price: 25
+            },
+            {
+                image: "https://i0.wp.com/blendofspicesbysara.com/wp-content/uploads/2020/10/PXL_20201011_200951855.PORTRAIT-01.jpeg?fit=%2C&ssl=1",
+                name: "Chicken Biryani",
+                price: 280
+            },
+            {
+                image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/04/kadai-paneer-recipe.jpg",
+                name: "Kadai Paneer",
+                price: 220
+            },
+            {
+                image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/04/kadai-paneer-recipe.jpg",
+                name: "Tandoori Chicken",
+                price: 260
+            },
+            {
+                image: "https://www.funfoodfrolic.com/wp-content/uploads/2022/11/Matar-Pulao-Blog.jpg",
+                name: "Matar Pulao",
+                price: 150
+            },
+            {
+                image: "https://www.kuchpakrahahai.in/wp-content/uploads/2020/05/Rasgulla-2BRecipe-2Bin-2BPressure-2BCooker.jpg",
+                name: "Rasgulla",
+                price: 30
+            },
+            {
+                image: "https://bakewithzoha.com/wp-content/uploads/2023/04/gulab-jamun-featured.jpg",
+                name: "Gulab Jamun",
+                price: 25
+            },
+            {
+                image: "https://www.indianveggiedelight.com/wp-content/uploads/2023/01/sweet-lassi-recipe-featured.jpg",
+                name: "Lassi",
+                price: 50
+            },
+            {
+                image: "https://www.cookwithmanali.com/masala-chaas/masala-chaas-recipe/",
+                name: "Buttermilk",
+                price: 20
+            },
+            {
+                image: "https://www.teaforturmeric.com/wp-content/uploads/2021/11/Masala-Chai-Tea-Recipe-Card.jpg",
+                name: "Chai",
+                price: 10
+            },
+            {
+                image: "https://www.indianhealthyrecipes.com/wp-content/uploads/2022/04/mango-lassi-recipe.jpg",
+                name: "Mango Lassi",
+                price: 60
+            },
+            {
+                image: "https://bisleri-shop-storage.s3.ap-south-1.amazonaws.com/products/October2021/almIDXTVNqHF5b3IUYCk.jpg",
+                name: "Water Bottle",
+                price: 25
+            },
+            {
+                image: "https://www.luckystore.in/cdn/shop/products/CocaColaOriginal250ML_imported.png?v=1670837210",
+                name: "Coca-Cola",
+                price: 55
+            },
+            {
+                image: "https://fattaak.in/cdn/shop/files/21_273db184-47c6-4873-8c30-c706a5749d8d.jpg?v=1688054375&width=1946",
+                name: "Thums Up",
+                price: 30
+            },
+            {
+                image: "https://m.media-amazon.com/images/I/61HATKJHZIL.jpg",
+                name: "Sprite",
+                price: 25
+            },
+            {
+                image: "https://pipingpotcurry.com/wp-content/uploads/2022/10/Air-fryer-onion-pakora-Piping-Pot-Curry-1.jpg",
+                name: "Pakoda",
+                price: 40
+            },
+            {
+                image: "https://www.carolinescooking.com/wp-content/uploads/2023/07/papdi-chaat-featured-pic-sq.jpg",
+                name: "Papdi Chaat",
+                price: 50
+            },
+            {
+                image: "https://www.vegrecipesofindia.com/wp-content/uploads/2017/01/bhutte-ka-kees-recipe-1.jpg",
+                name: "Bhutte Ka Kees",
+                price: 75
+            },
+            {
+                image: "https://mabtheo.com/cdn/shop/articles/Jalebi_1080x.jpg?v=1663504368",
+                name: "Jalebi",
+                price: 55
+            }
+
+        ]
+
+
+        function display_Movies(data) {
+
+            document.getElementById("menu-cards").innerHTML = "";
+
+            let html_String = ``;
+
+            for (let i = 0; i < data.length; i++) {
+                html_String = html_String + `
+                <div class="card" id="card">
+                <div class="card-img"><img src="${data[i].image}"
+                        alt="${data[i].name}"></div>
+                <div class="card-info">
+                    <h4>${data[i].name}</h4>
+                    <div class="star">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star-half-stroke"></i>
+                        </div>
+                        
+                    <h4>Rs. ${data[i].price} <a class="nav-links" href="cart.html" style="margin-left:175px;"><i class="fa-solid fa-cart-shopping"></i></a></h4>
+                </div>
+            </div>
+        `
+
+            }
+            document.getElementById("menu-cards").innerHTML = html_String;
+
+        }
+
+        display_Movies(menu);
+    </script>
+</body>
+
+</html>

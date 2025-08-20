@@ -1,0 +1,14 @@
+{
+  "name": "server-app",
+  "version": "1.0.0",
+  "description": "This is my application for serving files to the client side using  nodejs and expressjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "@KC7",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
